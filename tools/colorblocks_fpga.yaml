@@ -1,0 +1,13 @@
+# colorblocks_fpga.yaml — REARCH-v1 色块检测（合成数据）训练配置
+path: C:/Users/ASUS/Documents/kimi/workspace/TridentVision_auto_work/datasets/colorblocks
+train: train2017
+val: val2017
+annotations: annotations
+nc: 6
+names:
+  0: red
+  1: green
+  2: blue
+  3: yellow
+  4: black
+  5: white

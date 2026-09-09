@@ -1,0 +1,14 @@
+# colorblocks2_fpga.yaml — REARCH-v1 色块检测 v2（7类实拍色值/木纹/眩光/拼合，640×480 直池）
+path: C:/Users/ASUS/Documents/kimi/workspace/TridentVision_auto_work/datasets/colorblocks2
+train: train2017
+val: val2017
+annotations: annotations
+nc: 7
+names:
+  0: red
+  1: orange
+  2: yellow
+  3: green
+  4: cyan
+  5: blue
+  6: pink

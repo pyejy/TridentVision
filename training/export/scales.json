@@ -1,0 +1,334 @@
+{
+ "model.0": {
+  "scale": 0.00019691664731567653,
+  "src": "qat _fq_thr (model.0)"
+ },
+ "model.1": {
+  "scale": 0.00019786348202319715,
+  "src": "qat _fq_thr (model.1)"
+ },
+ "model.2.cv1": {
+  "scale": 5.5942343454771046e-05,
+  "src": "qat _fq_thr (model.2.cv1)"
+ },
+ "model.2.m.0.cv1": {
+  "scale": 7.811596618637442e-05,
+  "src": "qat _fq_thr (model.2.m.0.cv1)"
+ },
+ "model.2.m.0.cv2": {
+  "scale": 8.620252308601186e-05,
+  "src": "qat _fq_thr (model.2.m.0.cv2)"
+ },
+ "model.2.cv2": {
+  "scale": 9.341638227274112e-05,
+  "src": "qat _fq_thr (model.2.cv2)"
+ },
+ "model.2.cv3": {
+  "scale": 7.160593913487492e-05,
+  "src": "qat _fq_thr (model.2.cv3)"
+ },
+ "model.3": {
+  "scale": 6.517133696178865e-05,
+  "src": "qat _fq_thr (model.3)"
+ },
+ "model.4.cv1": {
+  "scale": 3.734715315887212e-05,
+  "src": "qat _fq_thr (model.4.cv1)"
+ },
+ "model.4.m.0.cv1": {
+  "scale": 4.2521662899386034e-05,
+  "src": "qat _fq_thr (model.4.m.0.cv1)"
+ },
+ "model.4.m.0.cv2": {
+  "scale": 5.913323564721801e-05,
+  "src": "qat _fq_thr (model.4.m.0.cv2)"
+ },
+ "model.4.cv2": {
+  "scale": 4.3869928077145696e-05,
+  "src": "qat _fq_thr (model.4.cv2)"
+ },
+ "model.4.cv3": {
+  "scale": 3.369245180791322e-05,
+  "src": "qat _fq_thr (model.4.cv3)"
+ },
+ "model.5": {
+  "scale": 3.000466930610484e-05,
+  "src": "qat _fq_thr (model.5)"
+ },
+ "model.6.cv1": {
+  "scale": 2.44593945545524e-05,
+  "src": "qat _fq_thr (model.6.cv1)"
+ },
+ "model.6.m.0.cv1": {
+  "scale": 2.5031942580076367e-05,
+  "src": "qat _fq_thr (model.6.m.0.cv1)"
+ },
+ "model.6.m.0.cv2": {
+  "scale": 2.3388257231715106e-05,
+  "src": "qat _fq_thr (model.6.m.0.cv2)"
+ },
+ "model.6.cv2": {
+  "scale": 1.9620931533802767e-05,
+  "src": "qat _fq_thr (model.6.cv2)"
+ },
+ "model.6.cv3": {
+  "scale": 2.0776208779247738e-05,
+  "src": "qat _fq_thr (model.6.cv3)"
+ },
+ "model.7": {
+  "scale": 1.1761463292005148e-05,
+  "src": "qat _fq_thr (model.7)"
+ },
+ "model.8.cv1": {
+  "scale": 7.891569836959631e-06,
+  "src": "qat _fq_thr (model.8.cv1)"
+ },
+ "model.8.m.0.cv1": {
+  "scale": 4.091717342136071e-06,
+  "src": "qat _fq_thr (model.8.m.0.cv1)"
+ },
+ "model.8.m.0.cv2": {
+  "scale": 2.1103203931508054e-06,
+  "src": "qat _fq_thr (model.8.m.0.cv2)"
+ },
+ "model.8.cv2": {
+  "scale": 4.533516966682127e-06,
+  "src": "qat _fq_thr (model.8.cv2)"
+ },
+ "model.8.cv3": {
+  "scale": 3.1785081346561725e-06,
+  "src": "qat _fq_thr (model.8.cv3)"
+ },
+ "model.9.cv1": {
+  "scale": 1.9858561102171845e-06,
+  "src": "qat _fq_thr (model.9.cv1)"
+ },
+ "model.9.cv2": {
+  "scale": 1.3519426044387623e-06,
+  "src": "qat _fq_thr (model.9.cv2)"
+ },
+ "model.10.cv1": {
+  "scale": 4.062817720788135e-06,
+  "src": "qat _fq_thr (model.10.cv1)"
+ },
+ "model.10.m.0.cv1": {
+  "scale": 3.4846251988886085e-06,
+  "src": "qat _fq_thr (model.10.m.0.cv1)"
+ },
+ "model.10.m.0.cv2": {
+  "scale": 1.7118979410616288e-06,
+  "src": "qat _fq_thr (model.10.m.0.cv2)"
+ },
+ "model.10.cv2": {
+  "scale": 2.5530547794032717e-06,
+  "src": "qat _fq_thr (model.10.cv2)"
+ },
+ "model.10.cv3": {
+  "scale": 3.5788851505080117e-06,
+  "src": "qat _fq_thr (model.10.cv3)"
+ },
+ "model.13.cv1": {
+  "scale": 1.7932179347637914e-05,
+  "src": "qat _fq_thr (model.13.cv1)"
+ },
+ "model.13.m.0.cv1": {
+  "scale": 1.5419792728049784e-05,
+  "src": "qat _fq_thr (model.13.m.0.cv1)"
+ },
+ "model.13.m.0.cv2": {
+  "scale": 2.1382356383422362e-05,
+  "src": "qat _fq_thr (model.13.m.0.cv2)"
+ },
+ "model.13.cv2": {
+  "scale": 1.5343800307622628e-05,
+  "src": "qat _fq_thr (model.13.cv2)"
+ },
+ "model.13.cv3": {
+  "scale": 2.2129012474073797e-05,
+  "src": "qat _fq_thr (model.13.cv3)"
+ },
+ "model.16.cv1": {
+  "scale": 2.7766501888617767e-05,
+  "src": "qat _fq_thr (model.16.cv1)"
+ },
+ "model.16.m.0.cv1": {
+  "scale": 4.077626383547984e-05,
+  "src": "qat _fq_thr (model.16.m.0.cv1)"
+ },
+ "model.16.m.0.cv2": {
+  "scale": 8.870293129482555e-05,
+  "src": "qat _fq_thr (model.16.m.0.cv2)"
+ },
+ "model.16.cv2": {
+  "scale": 4.573648644675304e-05,
+  "src": "qat _fq_thr (model.16.cv2)"
+ },
+ "model.16.cv3": {
+  "scale": 5.224801966744332e-05,
+  "src": "qat _fq_thr (model.16.cv3)"
+ },
+ "model.17": {
+  "scale": 3.100615176100368e-05,
+  "src": "qat _fq_thr (model.17)"
+ },
+ "model.19.cv1": {
+  "scale": 1.6179051161881977e-05,
+  "src": "qat _fq_thr (model.19.cv1)"
+ },
+ "model.19.m.0.cv1": {
+  "scale": 1.940020680460294e-05,
+  "src": "qat _fq_thr (model.19.m.0.cv1)"
+ },
+ "model.19.m.0.cv2": {
+  "scale": 3.000355968870584e-05,
+  "src": "qat _fq_thr (model.19.m.0.cv2)"
+ },
+ "model.19.cv2": {
+  "scale": 1.797773187043418e-05,
+  "src": "qat _fq_thr (model.19.cv2)"
+ },
+ "model.19.cv3": {
+  "scale": 2.5525669570328185e-05,
+  "src": "qat _fq_thr (model.19.cv3)"
+ },
+ "model.20": {
+  "scale": 1.0790602639228835e-05,
+  "src": "qat _fq_thr (model.20)"
+ },
+ "model.22.cv1": {
+  "scale": 6.79703686793017e-06,
+  "src": "qat _fq_thr (model.22.cv1)"
+ },
+ "model.22.m.0.cv1": {
+  "scale": 3.752867474155634e-06,
+  "src": "qat _fq_thr (model.22.m.0.cv1)"
+ },
+ "model.22.m.0.cv2": {
+  "scale": 4.571749652734837e-06,
+  "src": "qat _fq_thr (model.22.m.0.cv2)"
+ },
+ "model.22.cv2": {
+  "scale": 3.49630846962536e-06,
+  "src": "qat _fq_thr (model.22.cv2)"
+ },
+ "model.22.cv3": {
+  "scale": 1.1987069428238109e-05,
+  "src": "qat _fq_thr (model.22.cv3)"
+ },
+ "model.23.one2one_cv2.0.0": {
+  "scale": 2.870011941577589e-05,
+  "src": "qat _fq_thr (model.23.one2one_cv2.0.0)"
+ },
+ "model.23.one2one_cv2.0.1": {
+  "scale": 8.776376568067244e-05,
+  "src": "qat _fq_thr (model.23.one2one_cv2.0.1)"
+ },
+ "model.23.one2one_cv2.0.2": {
+  "scale": 0.0001396392740539575,
+  "src": "qat _fq_thr (model.23.one2one_cv2.0.2)"
+ },
+ "model.23.one2one_cv3.0.0": {
+  "scale": 7.855005578904236e-05,
+  "src": "qat _fq_thr (model.23.one2one_cv3.0.0)"
+ },
+ "model.23.one2one_cv3.0.1": {
+  "scale": 0.00045169362085551785,
+  "src": "qat _fq_thr (model.23.one2one_cv3.0.1)"
+ },
+ "model.23.one2one_cv3.0.2": {
+  "scale": 0.0009175005272564266,
+  "src": "qat _fq_thr (model.23.one2one_cv3.0.2)"
+ },
+ "model.23.one2one_cv2.1.0": {
+  "scale": 1.6924883225186282e-05,
+  "src": "qat _fq_thr (model.23.one2one_cv2.1.0)"
+ },
+ "model.23.one2one_cv2.1.1": {
+  "scale": 7.419713223737586e-05,
+  "src": "qat _fq_thr (model.23.one2one_cv2.1.1)"
+ },
+ "model.23.one2one_cv2.1.2": {
+  "scale": 7.994472480261916e-05,
+  "src": "qat _fq_thr (model.23.one2one_cv2.1.2)"
+ },
+ "model.23.one2one_cv3.1.0": {
+  "scale": 3.9946517411137495e-05,
+  "src": "qat _fq_thr (model.23.one2one_cv3.1.0)"
+ },
+ "model.23.one2one_cv3.1.1": {
+  "scale": 0.00017478125727012588,
+  "src": "qat _fq_thr (model.23.one2one_cv3.1.1)"
+ },
+ "model.23.one2one_cv3.1.2": {
+  "scale": 0.0005289568406136271,
+  "src": "qat _fq_thr (model.23.one2one_cv3.1.2)"
+ },
+ "model.23.one2one_cv2.2.0": {
+  "scale": 6.616688114455794e-06,
+  "src": "qat _fq_thr (model.23.one2one_cv2.2.0)"
+ },
+ "model.23.one2one_cv2.2.1": {
+  "scale": 3.5513832377977075e-05,
+  "src": "qat _fq_thr (model.23.one2one_cv2.2.1)"
+ },
+ "model.23.one2one_cv2.2.2": {
+  "scale": 2.7081911610513602e-05,
+  "src": "qat _fq_thr (model.23.one2one_cv2.2.2)"
+ },
+ "model.23.one2one_cv3.2.0": {
+  "scale": 3.234940001288394e-05,
+  "src": "qat _fq_thr (model.23.one2one_cv3.2.0)"
+ },
+ "model.23.one2one_cv3.2.1": {
+  "scale": 0.0001450423613405753,
+  "src": "qat _fq_thr (model.23.one2one_cv3.2.1)"
+ },
+ "model.23.one2one_cv3.2.2": {
+  "scale": 0.0003532997350447978,
+  "src": "qat _fq_thr (model.23.one2one_cv3.2.2)"
+ },
+ "model.2.m.0.add": {
+  "scale": 9.318339899984973e-05,
+  "src": "qat _fq_thr (model.2.m.0)"
+ },
+ "model.4.m.0.add": {
+  "scale": 5.94465115627189e-05,
+  "src": "qat _fq_thr (model.4.m.0)"
+ },
+ "model.6.m.0.add": {
+  "scale": 2.7741924772752405e-05,
+  "src": "qat _fq_thr (model.6.m.0)"
+ },
+ "model.8.m.0.add": {
+  "scale": 7.756620351747317e-06,
+  "src": "qat _fq_thr (model.8.m.0)"
+ },
+ "model.10.m.0.add": {
+  "scale": 4.319788284230742e-06,
+  "src": "qat _fq_thr (model.10.m.0)"
+ },
+ "model.13.m.0.add": {
+  "scale": 2.135481786243312e-05,
+  "src": "qat _fq_thr (model.13.m.0)"
+ },
+ "model.16.m.0.add": {
+  "scale": 8.787934779465994e-05,
+  "src": "qat _fq_thr (model.16.m.0)"
+ },
+ "model.19.m.0.add": {
+  "scale": 3.04216053152112e-05,
+  "src": "qat _fq_thr (model.19.m.0)"
+ },
+ "model.22.m.0.add": {
+  "scale": 7.701844361702488e-06,
+  "src": "qat _fq_thr (model.22.m.0)"
+ },
+ "model.9.add": {
+  "scale": 4.530450739094935e-06,
+  "src": "thr(model.8.cv3)+thr(model.9.cv2)\u2014\u2014SPPF add \u65e0 _fq_thr \uff08QAT \u672a\u6ce8\u5165\u70b9\uff09\uff0c\u53d6\u64cd\u4f5c\u6570\u9608\u503c\u548c\u4fdd\u4e0d\u9971\u548c"
+ },
+ "input": {
+  "scale": 0.00392156862745098,
+  "src": "uint8 \u50cf\u7d20 /255\uff08\u524d\u7aef\u7cbe\u786e\uff09"
+ }
+}

@@ -1,0 +1,30 @@
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 233 (S_AXI_G2D_arid) of tv3h_bd_wrapper expects 4 bits, got 2.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 2 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 244 (S_AXI_G2D_awid) of tv3h_bd_wrapper expects 4 bits, got 2.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 2 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 252 (S_AXI_G2D_bid) of tv3h_bd_wrapper expects 4 bits, got 2.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 2 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 270 (S_AXI_POOL_arid) of tv3h_bd_wrapper expects 4 bits, got 3.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 1 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 281 (S_AXI_POOL_awid) of tv3h_bd_wrapper expects 4 bits, got 3.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 1 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 307 (S_AXI_ROMDMA_arid) of tv3h_bd_wrapper expects 4 bits, got 3.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 1 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 318 (S_AXI_ROMDMA_awid) of tv3h_bd_wrapper expects 4 bits, got 3.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 1 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 344 (S_AXI_SNAP_arid) of tv3h_bd_wrapper expects 4 bits, got 3.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 1 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 355 (S_AXI_SNAP_awid) of tv3h_bd_wrapper expects 4 bits, got 3.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 1 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 381 (S_AXI_TFLD_arid) of tv3h_bd_wrapper expects 4 bits, got 3.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 1 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 392 (S_AXI_TFLD_awid) of tv3h_bd_wrapper expects 4 bits, got 3.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 1 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 418 (S_AXI_TOPK_arid) of tv3h_bd_wrapper expects 4 bits, got 3.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 1 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193: warning: Port 429 (S_AXI_TOPK_awid) of tv3h_bd_wrapper expects 4 bits, got 3.
+../../../TridentVision_auto_work/stage3_hdmi/hdl/stage3_hdmi_top.v:193:        : Padding 1 high bits of the port.
+../../../TridentVision_auto_work/stage3_hdmi/tfload/sd_card_top.v:104: warning: Port 7 (CPOL) of spi_master expects 1 bits, got 32.
+../../../TridentVision_auto_work/stage3_hdmi/tfload/sd_card_top.v:104:        : Pruning 31 high bits of the expression.
+../../../TridentVision_auto_work/stage3_hdmi/tfload/sd_card_top.v:104: warning: Port 8 (CPHA) of spi_master expects 1 bits, got 32.
+../../../TridentVision_auto_work/stage3_hdmi/tfload/sd_card_top.v:104:        : Pruning 31 high bits of the expression.

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: "TridentVision: End-to-end YOLOv26m Object Detection on Kintex-7 FPGA"
+abstract: >-
+  An end-to-end YOLOv26m object detection pipeline on a cost-sensitive
+  Xilinx Kintex-7 (xc7k325t) FPGA: GigE Vision camera in, HDMI with
+  real-time bounding boxes out — fully standalone, no PC. Includes the
+  FPGA-friendly model re-architecture (REARCH-v1), int8 QAT training and
+  export chain, bit-exact C reference model, deployment assets, and a
+  DNA-bound license protection reference implementation.
+authors:
+  - name: "fromgof"
+    email: "2001__e@163.com"
+license: AGPL-3.0-only
+repository-code: "https://github.com/fromgof/TridentVision"
+keywords:
+  - FPGA
+  - Kintex-7
+  - YOLOv26m
+  - object detection
+  - GigE Vision
+  - HDMI
+  - int8 quantization
+  - QAT
+  - Verilog
+  - MicroBlaze
+year: 2026

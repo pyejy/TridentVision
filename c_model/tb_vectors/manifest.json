@@ -1,0 +1,9 @@
+{
+ "layout": "CHW, addr=(c*H+y)*W+x",
+ "H": 96,
+ "W": 96,
+ "C": 3,
+ "format": "\u6bcf\u884c\u4e00\u4e2a 2 \u4f4d\u5341\u516d\u8fdb\u5236\u5b57\u8282\uff08uint8 \u50cf\u7d20\u503c\uff09",
+ "pattern": "(x+y+c*37)%256",
+ "note": "C \u6a21\u578b --dump \u751f\u6210\u7684\u5404\u5c42 hex \u540c\u5e8f(int16, 4\u4f4dhex)"
+}

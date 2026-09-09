@@ -1,0 +1,63 @@
+# ---- Vivado / 构建产物 ----
+vivado/
+*.jou
+*.log
+.Xil/
+*.runs/
+*.gen/
+*.srcs/
+*.cache/
+*.hw/
+*.sim/
+*.bit
+*.mcs
+*.prm
+*.dcp
+*.xsa
+*.elf
+*.o
+*.obj
+*.vvp
+*.vcd
+
+# ---- 训练 / 数据集（不入库，本地或 Release） ----
+runs/
+datasets/
+采集的图像/
+*.pt
+ckpt*
+*.npz
+
+# ---- 调试现场（私人数据，永不入库） ----
+cap_debug/
+dumps/
+ila_capture/
+*.pcapng
+uart_*.txt
+*_out.txt
+
+# ---- 大二进制（走 Release 附件或可再生） ----
+*.img
+yolo26m*.bin
+*.exe
+*.pdb
+*.zip
+
+# ---- 备份与演进快照（演进史见 docs/ 文档） ----
+backups/
+backup_*/
+dustbin/
+*.bak*
+*.pre_*
+*.broken
+*.fixed
+*_snapshot/
+
+# ---- Python ----
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# ---- 系统 ----
+Thumbs.db
+.DS_Store

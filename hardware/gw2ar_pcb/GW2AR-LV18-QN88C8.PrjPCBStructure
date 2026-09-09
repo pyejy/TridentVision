@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=01_POWER.SchDoc|SheetNumber= 
+Record=NoMainPathDocument|SourceDocument=01_POWER.SchDoc|FileName=02_FPGA_U1.SchDoc|SheetNumber= 
+Record=NoMainPathDocument|SourceDocument=01_POWER.SchDoc|FileName=03_HDMI.SchDoc|SheetNumber= 
+Record=NoMainPathDocument|SourceDocument=01_POWER.SchDoc|FileName=04_TF.SchDoc|SheetNumber= 
